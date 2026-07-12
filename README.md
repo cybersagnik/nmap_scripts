@@ -7,6 +7,12 @@
 
 The Nmap Scripting Engine (NSE) is a powerful feature of Nmap that extends its capabilities beyond port scanning. It uses Lua-based scripts to automate tasks such as host discovery, service enumeration, vulnerability detection, and security testing, enabling efficient network assessment and penetration testing.
 
+## Objectives
+
+- To understand the purpose and functionality of the Nmap Scripting Engine (NSE).
+- To perform network discovery, service enumeration, vulnerability assessment, and security testing using NSE scripts.
+- To analyze script outputs and understand their role in network security assessment and penetration testing.
+
 ## Discovery Scripts
 
 - Discovery scripts gather basic information about the target without performing intrusive actions. They help identify services, host details, and other publicly available information.
